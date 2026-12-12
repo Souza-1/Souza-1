@@ -107,8 +107,6 @@ Me chamo Eduardo Souza, tenho 25 anos e sou natural de Manaus, Amazonas. Atualme
 
 ### 📊 Estatísticas no GitHub
 
-### 📊 Estatísticas no GitHub
-
 <p align="left">
     <img 
         height="165em" 
