@@ -1,16 +1,123 @@
-## Hi there 👋
+# 👩🏻‍💻 Eduardo Souza
 
-<!--
-**Souza-1/Souza-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Computação e Física`**
 
-Here are some ideas to get you started:
+Me chamo Eduardo Souza, tenho 25 anos e sou natural de Manaus, Amazonas. Atualmente curso Engenharia da Computação (FAMETRO) e Física (UFAM). Tenho interesse especial em projetos que interligam essas duas áreas, além de atuar com desenvolvimento de software (front-end e back-end), Inteligência Artificial e Automação utilizando linguagens como C, Java, JavaScript, Python e SQL. Compartilho minhas experiências profissionais e acadêmicas no meu LinkedIn, "[Eduardo Souza](https://www.linkedin.com/in/carlos-eduardo-ribeiro-de-souza-84abb0261/)", onde documento minha jornada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+    <a href="https://www.linkedin.com/in/carlos-eduardo-ribeiro-de-souza-84abb0261/" target="_blank">
+    <img alt="LinkedIn" title="Conecte-se no LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="mailto:carlosesouza013@gmail.com">
+    <img alt="Gmail" title="Envie um e-mail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+    <a href="https://github.com/Souza-1?tab=repositories">
+    <img alt="Repositórios" title="Veja meus repositórios" src="https://img.shields.io/badge/GitHub-Souza--1-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+</p>
+
+---
+
+### 🤖 Linguagens e Tecnologias
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img
+    align="left"
+    alt="Java"
+    title="Java"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+/>
+<img
+    align="left"
+    alt="C"
+    title="C"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<img
+    align="left"
+    alt="SQL"
+    title="SQL"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="LaTeX" 
+    title="LaTex"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg"
+/>
+
+<br/>
+<br/>
+
+### 🎯 Áreas de Foco & Experiência
+
+* 💻 **Desenvolvimento de Software:** Programação Orientada a Objetos (POO), estruturas de dados, desenvolvimento front-end e back-end.
+* 🗄️ **Banco de Dados:** Modelagem relacional e consultas SQL utilizando MySQL.
+* 🤖 **Automação, Eletrônica & IA:** Integração entre hardware e software, sistemas embarcados e aplicações de Inteligência Artificial.
+* 🔬 **Pesquisa & Extensão:** Vivência em ensino, monitoria e projetos acadêmicos no **PET-Física (UFAM)**.
+
+---
+
+### 📊 Estatísticas no GitHub
+
+### 📊 Estatísticas no GitHub
+
+<p align="left">
+    <img 
+        height="165em" 
+        src="https://github-readme-stats.vercel.app/api?username=Souza-1&locale=pt-br&show_icons=true&bg_color=0d1117&title_color=b8d800&icon_color=b8d800&ring_color=b8d800&text_color=e6edf3&border_color=21262d&include_all_commits=true&count_private=true" 
+        alt="Estatísticas do GitHub" 
+    />
+    <img 
+        height="165em" 
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souza-1&locale=pt-br&layout=compact&langs_count=6&bg_color=0d1117&title_color=b8d800&text_color=e6edf3&border_color=21262d" 
+        alt="Linguagens mais usadas" 
+    />
+</p>
