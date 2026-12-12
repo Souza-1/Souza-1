@@ -5,7 +5,7 @@
 Me chamo Eduardo Souza, tenho 25 anos e sou natural de Manaus, Amazonas. Atualmente curso Engenharia da Computação (FAMETRO) e Física (UFAM). Tenho interesse especial em projetos que interligam essas duas áreas, além de atuar com desenvolvimento de software (front-end e back-end), Inteligência Artificial e Automação utilizando linguagens como C, Java, JavaScript, Python e SQL. Compartilho minhas experiências profissionais e acadêmicas no meu LinkedIn, "[Eduardo Souza](https://www.linkedin.com/in/eduardosouzaa01/)", onde documento minha jornada.
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/carlos-eduardo-ribeiro-de-souza-84abb0261/" target="_blank">
+    <a href="https://www.linkedin.com/in/eduardosouzaa01/" target="_blank">
     <img alt="LinkedIn" title="Conecte-se no LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
     <a href="mailto:carlosesouza013@gmail.com">
