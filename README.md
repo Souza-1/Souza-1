@@ -66,16 +66,8 @@ Me chamo Eduardo Souza, tenho 25 anos e sou natural de Manaus, Amazonas. Atualme
     title="C++"
     width="30px"
     style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
-/>
-<img
-  align="left"
-  alt="ESP32"
-  title="ESP32"
-  width="30px"
-  style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/espressif.svg"
-/>
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg"
+/>          
 <img 
     align="left" 
     alt="Python" 
@@ -99,6 +91,14 @@ Me chamo Eduardo Souza, tenho 25 anos e sou natural de Manaus, Amazonas. Atualme
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img
+  align="left"
+  alt="ESP32"
+  title="ESP32"
+  width="30px"
+  style="padding-right: 10px;"
+  src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/espressif.svg"
 />
 <img 
     align="left" 
