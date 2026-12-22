@@ -116,12 +116,12 @@ Me chamo Eduardo Souza, tenho 25 anos e sou natural de Manaus, Amazonas. Atualme
     alt="Estatísticas do GitHub"
     height="165"
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Souza-1&show_icons=true&bg_color=0d1117&title_color=b8d800&text_color=e6edf3&border_color=21262d&locale=pt-br&v4"     
+    src="https://github-readme-stats.vercel.app/api?username=Souza-1&show_icons=true&bg_color=0d1117&title_color=b8d800&text_color=e6edf3&border_color=21262d&locale=pt-br&v5&cache_seconds=1800"     
 />            
 <img 
     alt="Linguagens mais usadas"
     height="165"
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souza-1&layout=compact&langs_count=6&bg_color=0d1117&title_color=b8d800&text_color=e6edf3&border_color=21262d&locale=pt-br&v3"      
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souza-1&layout=compact&langs_count=6&bg_color=0d1117&title_color=b8d800&text_color=e6edf3&border_color=21262d&locale=pt-br&v5&cache_seconds=1800"      
 />
 </p>
