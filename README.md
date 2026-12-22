@@ -24,77 +24,77 @@ Me chamo Eduardo Souza, tenho 25 anos e sou natural de Manaus, Amazonas. Atualme
 <img 
     alt="HTML"
     title="HTML" 
-    width="25px" 
+    width="35px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
 />
 <img 
     alt="CSS" 
     title="CSS"
-    width="25px" 
+    width="35px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
 <img 
     alt="JavaScript" 
     title="JavaScript"
-    width="25px" 
+    width="35px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
 <img
     alt="Java"
     title="Java"
-    width="25px"
+    width="35px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
 />
 <img
     alt="C"
     title="C"
-    width="25px"
+    width="35px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
 />
 <img
     alt="C++"
     title="C++"
-    width="25px"
+    width="35px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg"
 />          
 <img 
     alt="Python" 
     title="Python"
-    width="25px" 
+    width="35px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 <img
     alt="SQL"
     title="SQL"
-    width="25px" 
+    width="35px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
 />
 <img 
     alt="Git" 
     title="Git"
-    width="25px" 
+    width="35px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 <img
     alt="ESP32"
     title="ESP32"
-    width="25px"
+    width="35px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/espressif.svg"
 />
 <img 
     alt="LaTeX" 
     title="LaTeX"
-    width="25px" 
+    width="35px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg"
 />
